@@ -29,4 +29,5 @@ The Part II report is in report.pdf.
 
 ## Recorded demo
 
-**Pending.** Add the link to the combined demo here before submitting. All three team members speak about their contributions in the same video.
+[Download the team demo](https://github.com/andore482/ECE3715_FINAL_Trevor_George_Andrew/releases/latest/download/ECE3715_Final_Demo.mp4)
+
